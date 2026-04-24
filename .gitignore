@@ -1,0 +1,17 @@
+# 忽略本地用户录入的真实数据
+tasks.json
+
+# 忽略API Key等本地配置文件
+config.json
+
+# 忽略包含敏感信息或临时记录的文件
+cmd
+
+# Python 缓存和运行文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Mac 系统文件
+.DS_Store
